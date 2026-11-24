@@ -1,41 +1,41 @@
 [
   {
-    "image": "mm_01_title.jpg",
+    "image": "mm_01_title.png",
     "showText": true,
     "textPosition": "bottom",
     "title": "テトロミノで、陣地を奪い合う",
     "text": "1か月で完成できるゲームを作る課題で、シンプルな対戦ボードゲームに挑戦しました。お手本は、遊んで楽しかった「スーパー○×ゲーム」。ああいう手軽で駆け引きのあるボードゲームを、ブロックの形で陣地を取り合う形で作ろうと考えました。"
   },
   {
-    "image": "mm_02_shapes.jpg",
+    "image": "mm_02_shapes.png",
     "showText": true,
     "textPosition": "bottom",
     "title": "形が、選択肢になる",
     "text": "ブロックはぴったり組み合わさるので、どこに置くかに奥深さが生まれると考えました。毎ターン、1マス・2〜3マス・4マスの中から選んで置きます。置くと次の形がランダムに変わり、1マスを使うと残りの二つを引き直せます。暗い色は直前に置かれたブロックです。"
   },
   {
-    "image": "mm_03_grid.jpg",
+    "image": "mm_03_grid.png",
     "showText": true,
     "textPosition": "bottom",
     "title": "半分を超えたら、自分の陣地",
     "text": "ゾーンの半分より多くを埋めると、そのゾーンを獲得します。以後は誰も置けなくなり、22点に加えて空いていたマスの分も自分の点になります。ブロック一つにつき1点なので、獲得の価値は大きく、どこを取りに行くかが勝負を分けます。"
   },
   {
-    "image": "mm_06_simplify.jpg",
+    "image": "mm_06_simplify.png",
     "showText": true,
     "textPosition": "bottom",
     "title": "盤の中の、盤",
     "text": "大きな盤の中に小さな盤が入り、すべて自動で生成されます。一番小さなマスが、誰がブロックを置いたかを記録し、そこからゾーンの持ち主と得点を計算します。ブロックの四角も、マスにぴったり合う大きさと間隔に調整しました。"
   },
   {
-    "image": "mm_04_bugs.jpg",
+    "image": "mm_04_bugs.png",
     "showText": true,
     "textPosition": "bottom",
     "title": "バグは、再現できれば怖くない",
     "text": "灰色は置こうとしている場所のプレビューです。マスに吸着する仕組みにしたところ、一部の場所でブロックが選べなくなりました。条件を突き止めると、吸着で瞬間移動したブロックをOnMouseが検出できていませんでした。レイキャストに切り替えて解決しています。機能は一つずつ単独で完成させてから組み合わせるので、原因も見つけやすくなります。"
   },
   {
-    "image": "mm_05_rules.jpg",
+    "image": "mm_05_rules.png",
     "showText": true,
     "textPosition": "bottom",
     "title": "自由すぎると、誰も戦わない",
